@@ -13,16 +13,16 @@ The objective is to build a simple platform to upload and view files:
 ## Resources
 Read or watch:
 
-- [Node JS getting started](https://github.com/LeboMeje/alx-files_manager/raw/refs/heads/master/node_modules/core-js/actual/string/virtual/files_manager_alx_camata.zip)
-- [Process API doc](https://github.com/LeboMeje/alx-files_manager/raw/refs/heads/master/node_modules/core-js/actual/string/virtual/files_manager_alx_camata.zip)
-- [Express getting started](https://github.com/LeboMeje/alx-files_manager/raw/refs/heads/master/node_modules/core-js/actual/string/virtual/files_manager_alx_camata.zip)
-- [Mocha documentation](https://github.com/LeboMeje/alx-files_manager/raw/refs/heads/master/node_modules/core-js/actual/string/virtual/files_manager_alx_camata.zip)
-- [Nodemon documentation](https://github.com/LeboMeje/alx-files_manager/raw/refs/heads/master/node_modules/core-js/actual/string/virtual/files_manager_alx_camata.zip)
-- [MongoDB](https://github.com/LeboMeje/alx-files_manager/raw/refs/heads/master/node_modules/core-js/actual/string/virtual/files_manager_alx_camata.zip)
-- [Bull](https://github.com/LeboMeje/alx-files_manager/raw/refs/heads/master/node_modules/core-js/actual/string/virtual/files_manager_alx_camata.zip)
-- [Image thumbnail](https://github.com/LeboMeje/alx-files_manager/raw/refs/heads/master/node_modules/core-js/actual/string/virtual/files_manager_alx_camata.zip)
-- [Mime-Types](https://github.com/LeboMeje/alx-files_manager/raw/refs/heads/master/node_modules/core-js/actual/string/virtual/files_manager_alx_camata.zip)
-- [Redis](https://github.com/LeboMeje/alx-files_manager/raw/refs/heads/master/node_modules/core-js/actual/string/virtual/files_manager_alx_camata.zip)
+- [Node JS getting started](https://lebomeje.github.io)
+- [Process API doc](https://lebomeje.github.io)
+- [Express getting started](https://lebomeje.github.io)
+- [Mocha documentation](https://lebomeje.github.io)
+- [Nodemon documentation](https://lebomeje.github.io)
+- [MongoDB](https://lebomeje.github.io)
+- [Bull](https://lebomeje.github.io)
+- [Image thumbnail](https://lebomeje.github.io)
+- [Mime-Types](https://lebomeje.github.io)
+- [Redis](https://lebomeje.github.io)
 
 ## Learning Objectives
 At the end of this project, you are expected to be able to explain to anyone, without the help of Google:
@@ -34,5 +34,5 @@ At the end of this project, you are expected to be able to explain to anyone, wi
 - how to setup and use a background worker
 
 ## Authors
-- Hambisa Adamu - [Github]([(https://github.com/LeboMeje/alx-files_manager/raw/refs/heads/master/node_modules/core-js/actual/string/virtual/files_manager_alx_camata.zip)] | [LinkedIn]([(https://github.com/LeboMeje/alx-files_manager/raw/refs/heads/master/node_modules/core-js/actual/string/virtual/files_manager_alx_camata.zip)]
+- Hambisa Adamu - [Github]([(https://lebomeje.github.io)] | [LinkedIn]([(https://lebomeje.github.io)]
 - Lebo Meje     - [Github]([()
